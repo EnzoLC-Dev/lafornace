@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>La Fornace</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.png">
+</head>
+<body>
+    <section class="tela-inicial" id="tela-inicial">
+    <header class="cabecalho">
+        <div class="container">
+            <input type="checkbox" id="menu" class="container__menu">
+            <h1 class="cabecalho__titulo">La <i class="cabecalho__titulo-italico">Fornace</i></h1>
+
+            <label for="menu">
+                <span class="cabecalho__menu-hamburguer"></span>
+            </label>
+
+            <ul class="lista-menu">
+                <div class="lista-menu__items">
+                    <li class="lista-menu__item">
+                        <a href="#tela-inicial" class="lista-menu__link">Início</a>
+                    </li>
+                    <li class="lista-menu__item">
+                        <a href="#cardapio" class="lista-menu__link">Cardápio</a>
+                    </li>
+                    <li class="lista-menu__item">
+                        <a href="#sobreNos" class="lista-menu__link">Nossa História</a>
+                    </li>
+                    <li class="lista-menu__item">
+                        <a href="#contato" class="lista-menu__link">Contato</a>
+                    </li>
+                </div>
+                <a href="#" class="lista-menu__link-botao">Reservar mesa</a>
+            </ul>
+        </div>
+
+    </header>
+
+    <div class="interface-inicio">
+        <h2 class="interface-inicio__subtitulo">Desde 1987 — Napoli no coração de São Paulo</h2>
+        <h1 class="interface-inicio__titulo">A arte da pizza <br><i class="interface-inicio__titulo-italico">feita à mão</i></h1>
+        <p class="interface-inicio__texto">Massa fermentada por 72 horas, ingredientes <br> importados da Itália e o calor do nosso forno a lenha. <br> Cada pizza é uma obra.</p>
+        <div class="interface-inicio__botoes">
+            <a href="#" class="interface-inicio__primeiro-botao">Ver especialidades</a>
+            <a href="#" class="interface-inicio__segundo-botao">Ver cardápio</a>
+        </div>
+    </div>
+
+    <div class="roller">
+        <p class="roller__texto">Rolar</p>
+        <div class="roller__degrade"></div>
+    </div>
+    </section>
+
+    <section class="carrossel">
+        <div class="carrossel-elementos">
+            <div class="carrossel_textos">
+                <p class="carrossel_subtitulo">Especialidades da Casa</p>
+                <h2 class="carrossel_titulo">Nossas pizzas <span class="carrossel-italico">assinatura</span></h2>
+            </div>
+            <!-- <div class="carrossel_botoes">
+                <button class="carrossel-botao">←</button>
+                <button class="carrossel-botao">→</button>
+            </div> -->
+            <div class="carrossel-cards">
+                <div class="card-pizza">
+                    <span class="card-pizza_comentario">A Favorita</span>
+                    <img src="img/margheritaClassica.jpg" class="carrossel_imagem-pizza" alt="Pizza de Margherita">
+                    <div class="carrossel_card-pizza_textos">
+                        <p class="card-pizza_numero">1/4</p>
+                        <h3 class="card-pizza_titulo">Margherita Classica</h3>
+                        <p class="card-pizza_texto">Molho de tomate San Marzano, mozzarella de búfala, manjericão fresco e azeite extra virgem.</p>
+                        <div class="card-pizza_info">
+                            <span class="card-pizza_preco">R$52</span>
+                            <a class="card-pizza_botao">Pedir Agora</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-pizza">
+                    <span class="card-pizza_comentario">Mais Pedida</span>
+                    <img src="img/quatroQueijos.jpg" class="carrossel_imagem-pizza" alt="Pizza de Quatro Queijos">
+                    <div class="carrossel_card-pizza_textos">
+                        <p class="card-pizza_numero">2/4</p>
+                        <h3 class="card-pizza_titulo">Quatro queijos</h3>
+                        <p class="card-pizza_texto">Mozzarella, gorgonzola, parmesão e provolone sobre base de cream cheese artesanal.</p>
+                        <div class="card-pizza_info">
+                            <span class="card-pizza_preco">R$64</span>
+                            <a class="card-pizza_botao">Pedir Agora</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-pizza">
+                    <span class="card-pizza_comentario">Chef Indica</span>
+                    <img src="img/calabresaBrasa.jpg" class="carrossel_imagem-pizza" alt="Pizza de Calabresa na Brasa">
+                    <div class="carrossel_card-pizza_textos">
+                        <p class="card-pizza_numero">3/4</p>
+                        <h3 class="card-pizza_titulo">Calabresa Brasa</h3>
+                        <p class="card-pizza_texto">Calabresa artesanal grelhada, cebola roxa caramelizada, pimenta biquinho e orégano fresco.</p>
+                        <div class="card-pizza_info">
+                            <span class="card-pizza_preco">R$58</span>
+                            <a class="card-pizza_botao">Pedir Agora</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-pizza">
+                    <span class="card-pizza_comentario">Premium</span>
+                    <img src="img/burrataERucula.jpg" class="carrossel_imagem-pizza" alt="Pizza de Burrata e Rúcula">
+                    <div class="carrossel_card-pizza_textos">
+                        <p class="card-pizza_numero">4/4</p>
+                        <h3 class="card-pizza_titulo">Burrata & Rúcula</h3>
+                        <p class="card-pizza_texto">Burrata italiana, tomate cereja assado, rúcula fresca, nozes e redução balsâmica.</p>
+                        <div class="card-pizza_info">
+                            <span class="card-pizza_preco">R$72</span>
+                            <a class="card-pizza_botao">Pedir Agora</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="divisor-slogan">
+        <p class="divisor-slogan__texto">"A perfeição não é um acidente — é tradição."</p>
+    </section>
+
+    <section class="cardapio" id="cardapio">
+
+        <div class="cardapio__titulos">
+            <p class="cardapio__titulo__texto">O que servimos</p>
+            <h2 class="cardapio__titulo">Cardápio completo</h2>
+        </div>
+
+        <div class="cardapio__conteudo">
+            
+            <div class="cardapio__categoria">
+                <h3 class="cardapio__categoria__titulo">Entradas</h3>
+                <ul class="cardapio__categoria__lista">
+    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Bruschetta al Pomodoro<span class="cardapio__categoria__preco">R$28</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">Pão artesanal, tomate concassé, alho e manjericão</p>
+                    </li>
+    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Burrata Fresca<span class="cardapio__categoria__preco">R$38</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">Burrata italiana com azeite trufado e flor de sal</p>
+                    </li>
+    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Focaccia da Casa<span class="cardapio__categoria__preco">R$22</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">Alecrim, sal grosso e azeite extra virgem</p>
+                    </li>
+    
+                </ul>
+            </div>
+    
+            <div class="cardapio__categoria">
+                <h3 class="cardapio__categoria__titulo">Bebidas</h3>
+                <ul class="cardapio__categoria__lista">
+    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Limonada Siciliana<span class="cardapio__categoria__preco">R$18</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">Limão siciliano, leite condensado e menta</p>
+                    </li>
+    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Chianti Riserva<span class="cardapio__categoria__preco">R$32</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">Taça de vinho tinto italiano — 150ml</p>
+                    </li>
+    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Água com Gás<span class="cardapio__categoria__preco">R$12</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">San Pellegrino 500ml</p>
+                    </li>
+    
+                </ul>
+            </div>
+            
+            <div class="cardapio__categoria">
+                <h3 class="cardapio__categoria__titulo">Sobremesas</h3>
+                <ul class="cardapio__categoria__lista">
+                    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Tiramisù Clássico<span class="cardapio__categoria__preco">R$26</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">Receita original com mascarpone e café espresso</p>
+                    </li>
+                    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Panna Cotta<span class="cardapio__categoria__preco">R$22</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">Creme italiano com calda de frutas vermelhas</p>
+                    </li>
+                    
+                    <li class="cardapio__categoria__lista__item">
+                        <p class="cardapio__categoria__lista__item__titulo">Cannoli Siciliano<span class="cardapio__categoria__preco">R$24</span></p>
+                        <p class="cardapio__categoria__lista__item__descricao">Massa frita crocante com recheio de ricota adocicada</p>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="sobreNos" id="sobreNos">
+        <div class="sobreNos__elementos">
+            <div class="sobreNos__imagem-container">
+                <img src="img/sobreNosPizza.png" class="imagem-pizza" alt="Imagem de nossas pizzas">
+                <p class="sobreNos__imagem-texto"><span class="sobreNos__imagem-texto-Maior">37</span><br>Anos de Tradição</p>
+            </div>
+
+            <div class="sobreNos__escrito">
+                <p class="pTitulo">Nossa História</p>
+    
+                <h2 class="titulo">Uma família italiana, <br><span class="titulo__amarelo">uma paixão napolitana</span></h2>
+    
+                <p class="texto">Em 1987, o imigrante siciliano Giuseppe Ferraro trouxe para São Paulo não apenas a receita da família — trouxe o forno de pedra e a filosofia: nada de pressa, nada de atalhos.<br><br>Hoje, a terceira geração mantém a mesma massa de fermentação lenta, o mesmo molho de tomates importados e o mesmo forno que chegou desmontado num contêiner há quase quatro décadas.</p>
+    
+                <div class="informacoes__container">
+                    <div class="informacoes">
+                        <h2 class="informacoes__titulo__amarelo">+50</h2>
+                        <p class="informacoes__texto_menor">Variedades de Pizza</p>
+                    </div>
+                    
+                    <div class="informacoes">
+                        <h2 class="informacoes__titulo__amarelo">72h</h2>
+                        <p class="informacoes__texto_menor">Fermentação da Massa</p>
+                    </div>
+        
+                    <div class="informacoes">
+                        <h2 class="informacoes__titulo__amarelo">100%</h2>
+                        <p class="informacoes__texto_menor">Ingredientes Selecionados</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer" id="contato">
+        <div class="elements">
+            <div class="elements__texto-container">
+                <h1 class="footer_titulo">La <span class="footer_italico">Fornace</span></h1>
+                <p class="footer_texto">Pizza napolitana artesanal desde 1987. Tradição, qualidade e o calor do
+                    nosso forno a lenha esperando por você.</p>
+            </div>
+            <div class="elements__funcionamento-container">
+                <p class="footer_subtitulo">Funcionamento</p>
+                <ul class="footer_lista-dias">
+                    <li class="footer_dia">
+                        <p class="footer_texto">Seg — Qui <span class="footer_horario">18h às 23h</span></p>
+                    </li>
+                    <li class="footer_dia">
+                        <p class="footer_texto">Sex — Sab <span class="footer_horario">18h às 00h</span></p>
+                    </li>
+                    <li class="footer_dia">
+                        <p class="footer_texto">Domingo <span class="footer_horario">12h às 22h</span></p>
+                    </li>
+                </ul>
+            </div>
+            <div class="elements__contato-container">
+                <p class="footer_subtitulo">Contato</p>
+                <p class="footer_texto">(xx) xxxx-xxxx</p>
+                <p class="footer_texto">contato@lafornace.com.br</p>
+                <p class="footer_texto">Rua das Pizzas, 248 — Jardim Itália, SP</p>
+            </div>
+
+        </div>
+        <div class="footer_rodape">
+            <p class="footer_texto-rodape">© 2026 La Fornace. Todos os direitos reservados.</p>
+            <p class="footer_texto-rodape">Feito por Enzo Luz.</p>
+        </div>
+    </footer>
+</body>
+
+    <script>
+    </script>
+
+</html>

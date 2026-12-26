@@ -1,0 +1,132 @@
+.sobreNos{
+    background-color: var(--marrom-secundario);
+    padding: 30px 0;
+}
+
+.imagem-pizza{
+    border-radius: 1rem;
+    width: 100%;
+    background-position: right;
+}
+
+.pTitulo{
+    color: var(--laranja);
+    text-transform: uppercase;
+    font-family: var(--fonte-terciaria);
+    font-size: 0.8125rem;
+    letter-spacing: 3.2px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.titulo{
+    font-family: var(--fonte-titulos);
+    font-weight: 700;
+    font-size: 1.625rem;
+    color: var(--bege-claro);
+    margin: 10px 0;
+}
+
+.titulo__amarelo{
+    color: var(--laranja);
+    font-style: italic;
+}
+
+.texto{
+    font-family: var(--fonte-secundaria);
+    font-weight: 300;
+    font-size: 1rem;
+    color: var(--bege-principal);
+    opacity: 75%;
+    line-height: 1.7;
+}
+
+.informacoes__texto_menor{
+    font-family: var(--fonte-secundaria);
+    font-size: 0.75rem;
+    font-weight: 300;
+    color: var(--bege-principal);
+    text-transform: uppercase;
+    opacity: 75%;
+}
+
+.sobreNos__elementos{
+    margin: auto;
+    width: 90%;
+}
+
+.sobreNos__imagem-container{
+    position: relative;
+}
+
+.sobreNos__imagem-texto{
+    position: absolute;
+    background-color: var(--vermelho);
+    color: rgb(from var(--bege-claro) r g b / 80%);
+    font-family: var(--fonte-secundaria);
+    text-transform: uppercase;
+    font-size: 0.8125rem;
+    padding: 10px;
+    letter-spacing: 1.28px;
+    line-height: 1.2;
+    border-radius: 5px;
+    top: 1%;
+    left: 1%;
+}
+
+.sobreNos__imagem-texto-Maior{
+    font-size: 3rem;
+    font-family: var(--fonte-titulos);
+    font-weight: 900;
+    color: var(--bege-claro);
+    letter-spacing: 0;
+}
+
+.maiusculo{
+    text-transform: uppercase;
+}
+
+.informacoes{
+    margin: 20px 0;
+}
+
+.informacoes__titulo__amarelo{
+    color: var(--laranja);
+    font-weight: 700;
+    font-family: var(--fonte-titulos);
+    font-size: 1.625rem;
+}
+
+@media screen and (min-width: 1024px){
+    .titulo{
+        font-size: 2.8125rem;
+        line-height: 1.1;
+    }
+
+    .sobreNos__elementos{
+        display: flex;
+        width: 90%;
+        justify-content: center;
+        gap: 3em;
+    }
+
+    .imagem-pizza{
+        width: 500px;
+    }
+
+    .sobreNos__escrito{
+        width: 34%;
+        line-height: 1.1;
+    }
+
+    .informacoes{
+        margin: 20px;
+        line-height: 1.5;
+        width: 20%;
+    }
+
+    .informacoes__container{
+        display: flex;
+        justify-content: space-around;
+    }
+}
