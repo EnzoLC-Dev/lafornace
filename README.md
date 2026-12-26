@@ -16,6 +16,8 @@ O layout utilizado como referência foi desenvolvido através do Figma AI.
 
 # Demonstração
 
+[Acessar projeto](https://lafornace-projeto.vercel.app/)
+
 # Funcionalidades
 
 - Navegação entre seções da página
