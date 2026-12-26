@@ -180,6 +180,8 @@
     position-area: top left;
     translate: 80% 120%;
     cursor: pointer;
+    width: 40px;
+    height: 40px;
 }
 
 .carrossel-cards::scroll-button(right){
