@@ -170,7 +170,7 @@
 
 .carrossel-cards::scroll-button(left), .carrossel-cards::scroll-button(right){
     content: "<";
-    font-family: Roboto, sans-serif;
+    font-family: var(--fonte-titulos);
     color: var(--laranja);
     border: 1px solid rgb(from var(--laranja) r g b / 60%);
     background-color: var(--marrom-de-fundo);
