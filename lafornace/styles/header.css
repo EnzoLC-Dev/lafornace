@@ -64,6 +64,7 @@
     display: none;
     position: absolute;
     top: 7%;
+    right: 0%;
     background-color: color-mix(in srgb, var(--marrom-de-fundo), transparent 5%);
     padding: 1em;
     width: 100%;
