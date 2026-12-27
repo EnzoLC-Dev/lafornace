@@ -8,6 +8,17 @@
     cursor: pointer;
 }
 
+.cabecalho__fechar-menu{
+    width: 32px;
+    height: 24px;
+    background-position: center;
+    background-image: url(../img/fecharMenu.svg);
+    background-repeat: no-repeat;
+    cursor: pointer;
+    display: inline-block;
+    float: right;
+}
+
 .tela-inicial{
     height: 100vh;
     background-image: linear-gradient(to left, rgba(0, 0, 0, 0) 0%, color-mix(in srgb, var(--marrom-de-fundo), transparent 15%) 40%), linear-gradient(color-mix(in srgb, var(--marrom-de-fundo), transparent 50%), color-mix(in srgb, var(--marrom-de-fundo), transparent 50%)), url(../img/FundoInicial.png);
@@ -198,7 +209,7 @@
 }
 
 @media screen and (min-width: 1024px){
-    .cabecalho__menu-hamburguer{
+    .cabecalho__menu-hamburguer, .cabecalho__fechar-menu{
         display: none;
     }
 
